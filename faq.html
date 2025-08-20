@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSpace - FAQ & Testimonials</title>
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #140128;
+      color: white;
+      line-height: 1.6;
+    }
+
+    /* HEADER (copied from homepage) */
+    header {
+      background: #192244;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #7efcfc;
+    }
+
+    .logo h1 {
+      color: #7efcfc;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #68d2d5;
+      font-weight: 600;
+      transition: 0.3s;
+      padding: 6px 10px;
+      border-radius: 5px;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #8b38d7;
+      color: #fff;
+    }
+
+    /* FAQ */
+    .faq {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .faq h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #7efcfc;
+    }
+
+    .faq-item {
+      margin-bottom: 15px;
+      background: #192244;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      background: #8b38d7;
+      padding: 15px;
+      cursor: pointer;
+      font-weight: bold;
+      color: white;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 15px;
+      background: #140128;
+      color: #68d2d5;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials {
+      padding: 60px 20px;
+      background: #192244;
+      text-align: center;
+    }
+
+    .testimonials h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #7efcfc;
+    }
+
+    .testimonial-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .testimonial {
+      background: #140128;
+      padding: 20px;
+      border-radius: 12px;
+      width: 250px;
+      color: #68d2d5;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .testimonial:hover {
+      transform: translateY(-5px);
+    }
+
+    /* FOOTER (copied from homepage) */
+    footer {
+      background: #0d0d1a;
+      padding: 50px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    footer h3 {
+      color: #7efcfc;
+      margin-bottom: 20px;
+      font-size: 1.3rem;
+    }
+
+    footer p {
+      margin: 8px 0;
+      color: #68d2d5;
+    }
+
+    .footer-bottom {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      color: #7efcfc;
+      border-top: 1px solid #68d2d5;
+      padding-top: 12px;
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25d366;
+      border-radius: 50%;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.3s;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1ebe5a;
+    }
+
+    .whatsapp-float img {
+      width: 35px;
+      height: 35px;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="TechSpace Logo">
+      <h1>TechSpace</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+        <li><a href="tutorials.html">Tutorials</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- FAQ SECTION -->
+  <section class="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">1. Is TechSpace free?</div>
+      <div class="faq-answer">No, TechSpace is not free. We offer affordable learning plans to give you access to premium tutorials and resources.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">2. What courses are available?</div>
+      <div class="faq-answer">We cover HTML, CSS, JavaScript, Python, and more coding essentials for beginners and intermediate learners.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">3. How do I enroll?</div>
+      <div class="faq-answer">Simply sign up on our website and choose a learning plan that fits your goals.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">4. Do I need prior coding experience?</div>
+      <div class="faq-answer">Not at all! TechSpace is beginner-friendly, designed to take you from zero to hero step by step.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">5. Can I learn at my own pace?</div>
+      <div class="faq-answer">Yes! Our courses are self-paced, so you can learn whenever and wherever you want.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">6. Do you provide project-based learning?</div>
+      <div class="faq-answer">Absolutely! You’ll work on real projects you can showcase in your portfolio.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">7. Is there a community to join?</div>
+      <div class="faq-answer">Yes, you can connect with other learners through our exclusive community groups.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">8. Will I get a mentor?</div>
+      <div class="faq-answer">We provide mentorship options where experienced developers guide your learning journey.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">9. Do you provide job placement help?</div>
+      <div class="faq-answer">Yes, we guide learners with interview prep and connect them with hiring opportunities.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">10. How do I contact TechSpace support?</div>
+      <div class="faq-answer">You can reach us via email at info@techspace.com or phone at 08075920691.</div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>What Our Learners Say</h2>
+    <div class="testimonial-container">
+      <div class="testimonial">"TechSpace made coding so simple! I built my first website in just 2 weeks." – Ada</div>
+      <div class="testimonial">"I love the structured tutorials. They’re easy to follow!" – David</div>
+      <div class="testimonial">"The mentorship helped me land my first coding internship." – Sarah</div>
+      <div class="testimonial">"Learning at my own pace was a game-changer." – Chinedu</div>
+      <div class="testimonial">"The community support kept me motivated every day." – Aisha</div>
+      <div class="testimonial">"I finally understood JavaScript thanks to TechSpace." – Michael</div>
+      <div class="testimonial">"The projects are real and practical – now I have a portfolio!" – Grace</div>
+      <div class="testimonial">"Best decision I made this year was joining TechSpace." – Yusuf</div>
+      <div class="testimonial">"Affordable, structured, and effective." – Ifeoma</div>
+      <div class="testimonial">"I went from zero coding knowledge to building apps!" – Daniel</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Contact TechSpace</h3>
+    <p>Email: info@techspace.com</p>
+    <p>Phone: 08075920691</p>
+    <p>Location: Lagos, Nigeria</p>
+    <div class="footer-bottom">
+      <p>&copy; 2025 TechSpace | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/2348075920691" class="whatsapp-float" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <script>
+    // FAQ toggle
+    document.querySelectorAll('.faq-question').forEach(q => {
+      q.addEventListener('click', () => {
+        const answer = q.nextElementSibling;
+        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+</body>
+</html>

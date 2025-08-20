@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - TechSpace</title>
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #140128;
+      color: white;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background: #192244;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #7efcfc;
+    }
+
+    .logo h1 {
+      color: #7efcfc;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #68d2d5;
+      font-weight: 600;
+      transition: 0.3s;
+      padding: 6px 10px;
+      border-radius: 5px;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #8b38d7;
+      color: #fff;
+    }
+
+    /* CONTACT SECTION */
+    .contact {
+      padding: 70px 20px;
+      text-align: center;
+      background: #192244;
+    }
+
+    .contact h2 {
+      font-size: 2.5rem;
+      color: #7efcfc;
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      max-width: 700px;
+      margin: 0 auto 30px;
+      font-size: 1.1rem;
+      color: #68d2d5;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #140128;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+      text-align: left;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 8px;
+      color: #7efcfc;
+      font-weight: bold;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 8px;
+      background: #192244;
+      color: white;
+    }
+
+    form textarea {
+      resize: none;
+    }
+
+    form button {
+      background: #8b38d7;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 30px;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #397585;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0d0d1a;
+      padding: 50px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    footer h3 {
+      color: #7efcfc;
+      margin-bottom: 20px;
+      font-size: 1.3rem;
+    }
+
+    footer p {
+      margin: 8px 0;
+      color: #68d2d5;
+    }
+
+    .footer-bottom {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      color: #7efcfc;
+      border-top: 1px solid #68d2d5;
+      padding-top: 12px;
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25d366;
+      border-radius: 50%;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.3s;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1ebe5a;
+    }
+
+    .whatsapp-float img {
+      width: 35px;
+      height: 35px;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="TechSpace Logo">
+      <h1>TechSpace</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="tutorials.html">Tutorials</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact">
+    <h2>Get in Touch with TechSpace</h2>
+    <p>
+      At TechSpace, we love hearing from our community of learners, coders, and dreamers. 
+      Whether you’re curious about our tutorials, want to collaborate on a project, or 
+      simply have a question about coding, we’re here to listen. Communication is at the 
+      heart of growth, and your feedback helps us create even better resources. Don’t 
+      hesitate—your journey in tech matters, and we want to support you every step of the way.
+    </p>
+
+    <form action="https://formspree.io/f/meozbggv" method="POST">
+      <label for="name">Your Name:</label>
+      <input type="text" name="name" id="name" required>
+
+      <label for="email">Your Email:</label>
+      <input type="email" name="email" id="email" required>
+
+      <label for="message">Your Message:</label>
+      <textarea name="message" id="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Contact TechSpace</h3>
+    <p>Email: info@techspace.com</p>
+    <p>Phone: 08075920691</p>
+    <p>Location: Lagos, Nigeria</p>
+    <div class="footer-bottom">
+      <p>&copy; 2025 TechSpace | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/2348075920691" class="whatsapp-float" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+</body>
+</html>

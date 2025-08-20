@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSpace - Tutorials</title>
+  <style>
+    /* RESET */
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif;}
+    body { background-color:#140128; color:white; line-height:1.6; }
+
+    /* HEADER */
+    header { background:#192244; display:flex; justify-content:space-between; align-items:center; padding:15px 50px; position:sticky; top:0; z-index:1000;}
+    .logo { display:flex; align-items:center; gap:10px; }
+    .logo img { width:55px; height:55px; border-radius:50%; object-fit:cover; border:2px solid #7efcfc; }
+    .logo h1 { color:#7efcfc; font-size:1.5rem; font-weight:bold; }
+    nav ul { list-style:none; display:flex; gap:25px; }
+    nav ul li a { text-decoration:none; color:#68d2d5; font-weight:600; transition:0.3s; padding:6px 10px; border-radius:5px; }
+    nav ul li a:hover, nav ul li a.active { background:#8b38d7; color:#fff; }
+
+    /* TUTORIALS */
+    .tutorials { padding:60px 20px; max-width:1000px; margin:auto; }
+    .tutorials h2 { text-align:center; margin-bottom:40px; font-size:2rem; color:#7efcfc; }
+    .tutorial-item { margin-bottom:30px; background:#192244; padding:20px; border-radius:12px; color:#68d2d5; box-shadow:0 4px 10px rgba(0,0,0,0.5);}
+    .tutorial-item a { color:#8b38d7; text-decoration:underline; font-weight:bold; }
+
+    /* FOOTER */
+    footer { background:#0d0d1a; padding:50px 20px; text-align:center; margin-top:60px;}
+    footer h3 { color:#7efcfc; margin-bottom:20px; font-size:1.3rem; }
+    footer p { margin:8px 0; color:#68d2d5; }
+    .footer-bottom { margin-top:25px; font-size:0.9rem; color:#7efcfc; border-top:1px solid #68d2d5; padding-top:12px; }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float { position:fixed; width:60px; height:60px; bottom:20px; right:20px; background-color:#25d366; border-radius:50%; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.3); z-index:100; display:flex; align-items:center; justify-content:center; transition:0.3s;}
+    .whatsapp-float:hover { background-color:#1ebe5a; }
+    .whatsapp-float img { width:35px; height:35px; }
+  </style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="TechSpace Logo">
+    <h1>TechSpace</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="tutorials.html" class="active">Tutorials</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- TUTORIALS CONTENT -->
+<section class="tutorials">
+  <h2>Ultimate Coding Tutorials for Beginners</h2>
+
+  <div class="tutorial-item">
+    <p><strong>HTML Basics for Beginners:</strong> Embark upon an extraordinarily detailed, step-by-step, meticulously organized exploration of hypertext markup language, designed specifically to transform absolute beginners into confident and imaginative web architects capable of crafting visually stunning, semantically meaningful, and fully responsive web pages that leave viewers utterly fascinated. <a href="https://www.youtube.com/watch?v=pQN-pnXPaVg" target="_blank">Watch the full HTML tutorial on YouTube here</a></p>
+  </div>
+
+  <div class="tutorial-item">
+    <p><strong>CSS Styling Techniques:</strong> Immerse yourself into an extensive, extraordinarily thorough, and visually enchanting odyssey of cascading style sheets, where you will learn to effortlessly manipulate color palettes, masterfully orchestrate typography hierarchies, achieve flawlessly balanced layouts, and unleash an endless array of creative design possibilities that will transform mundane web pages into captivating digital experiences. <a href="https://www.youtube.com/watch?v=yfoY53QXEnI" target="_blank">Watch the full CSS tutorial on YouTube here</a></p>
+  </div>
+
+  <div class="tutorial-item">
+    <p><strong>JavaScript Fundamentals:</strong> Dive deeply into an impressively comprehensive, intricately detailed, and remarkably engaging journey through the dynamic and interactive world of JavaScript programming, where you will gain unparalleled expertise in manipulating DOM elements, executing conditional logic, crafting reusable functions, and ultimately building highly interactive, fully functional, and impressively sophisticated web applications that astound users and elevate your coding prowess to extraordinary levels. <a href="https://www.youtube.com/watch?v=W6NZfCO5SIk" target="_blank">Watch the full JavaScript tutorial on YouTube here</a></p>
+  </div>
+
+  <div class="tutorial-item">
+    <p><strong>Python Programming for Beginners:</strong> Embark upon an incredibly immersive, exhaustively comprehensive, and exceptionally structured adventure into the fascinating realm of Python programming, equipping yourself with the extraordinary ability to write elegant scripts, construct dynamic data structures, automate complex tasks with remarkable efficiency, and ultimately become a highly proficient programmer capable of crafting solutions that are not only functional but delightfully ingenious, creative, and impressively sophisticated. <a href="https://www.youtube.com/watch?v=_uQrJ0TkZlc" target="_blank">Watch the full Python tutorial on YouTube here</a></p>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <h3>Contact TechSpace</h3>
+  <p>Email: info@techspace.com</p>
+  <p>Phone: 08075920691</p>
+  <p>Location: Lagos, Nigeria</p>
+  <div class="footer-bottom">
+    <p>&copy; 2025 TechSpace | All Rights Reserved</p>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/2348075920691" class="whatsapp-float" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+</html>
